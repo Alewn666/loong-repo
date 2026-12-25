@@ -1,0 +1,13 @@
+services:
+  loong-repo:
+    build: .
+    container_name: loong-repo
+    image: loong-repo:latest
+    ports:
+      # 宿主机 1100 -> 容器 8080（已在 NAS 部署为 1100 端口）。
+      # 客户端用 `loong sources <NAS_IP> 1100` 对应设置。
+      - "1100:8080"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp

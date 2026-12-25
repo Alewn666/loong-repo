@@ -1,0 +1,27 @@
+Package: chat
+Version: 1.0.0
+Size: 242576
+File: packages/chat_1.0.0.lpkg
+Sha256: aef717a12d64e7ceb603c8b76a6be66b8ef5d01a5e00deb8e30e932878541676
+Description: 灵珑聊天 LoongOS 原生客户端：登录/好友/单聊文本，复用 NAS 端到端加密
+
+Package: hello
+Version: 1.0.0
+Size: 5624
+File: packages/hello_1.0.0.lpkg
+Sha256: 2b018878ada16f26b569a7f178d9ece5a29c132deccf86a0ebc105e4f1dcc4a9
+Description: Hello World demo
+
+Package: hello
+Version: 2.0.0
+Size: 5624
+File: packages/hello_2.0.0.lpkg
+Sha256: 2b018878ada16f26b569a7f178d9ece5a29c132deccf86a0ebc105e4f1dcc4a9
+Description: Hello World demo v2
+
+Package: sched
+Version: 1.0.0
+Size: 7168
+File: packages/sched_1.0.0.lpkg
+Sha256: 95b53836f4877e6d6ff2fc3f27d0e92b7a099f0fd1b0f9af868cda1e0ad942d7
+Description: Scheduler demo

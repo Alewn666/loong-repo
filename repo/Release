@@ -1,0 +1,7 @@
+Origin: LoongOS LOONG repo
+Label: LOONG
+Suite: stable
+Components: main
+Architectures: aarch64
+Date: 2026-12-23T15:35:59Z
+SHA256: 3b939b73a64a8a6b70da4eabb9df55bf922c5bef26d66623f3bc2a46958bb2e7  Packages
